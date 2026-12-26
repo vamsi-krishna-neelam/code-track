@@ -1,0 +1,116 @@
+# Java and Maven
+target/
+*.class
+*.jar
+*.war
+
+# React and Node.js
+node_modules/
+dist/
+.vite/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Database and credentials
+.codetrack-local/
+*.key
+*.pem
+*.dump
+*.backup
+
+# IDE configuration
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+logs/
+
+# Operating system
+.DS_Store
+Thumbs.db
+EOFcat > .gitignore <<'EOF'
+# Java and Maven
+target/
+*.class
+*.jar
+*.war
+
+# React and Node.js
+node_modules/
+dist/
+.vite/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Database and credentials
+.codetrack-local/
+*.key
+*.pem
+*.dump
+*.backup
+
+# IDE configuration
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+logs/
+
+# Operating system
+.DS_Store
+Thumbs.db
+EOFcat > .gitignore <<'EOF'
+# Java and Maven
+target/
+*.class
+*.jar
+*.war
+
+# React and Node.js
+node_modules/
+dist/
+.vite/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Database and credentials
+.codetrack-local/
+*.key
+*.pem
+*.dump
+*.backup
+
+# IDE configuration
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+logs/
+
+# Operating system
+.DS_Store
+Thumbs.db

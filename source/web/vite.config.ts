@@ -1,0 +1,11 @@
+import { defineConfig } from "vite";
+import tailwind from "@tailwindcss/vite";
+export default defineConfig({
+  plugins: [tailwind()],
+  server: {
+    proxy: {
+      "/api/auth": "http://127.0.0.1:8081",
+      "/api/book": "http://127.0.0.1:8080",
+    },
+  },
+});
